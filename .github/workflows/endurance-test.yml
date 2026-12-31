@@ -1,12 +1,5 @@
 name: Endurance Test
-on:
-  push:
-    branches: [ master ]
-    tags:
-      - v*
-  schedule:
-    # run every 2 hours
-    - cron:  '12 */2 * * *'
+on: workflow_dispatch
 jobs:
   endurance-test:
     env:
