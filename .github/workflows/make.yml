@@ -1,15 +1,5 @@
 name: Build
-on:
-  pull_request:
-    branches: [ master ]
-  push:
-    # ci-sandbox is a branch dedicated to testing post-submit code.
-    branches: [ master, artifacts-pr ]
-    tags:
-      - v*
-  schedule:
-    # run on Mondays at 8AM
-    - cron:  '0 8 * * 1'
+on: workflow_dispatch
 env:
   # environment variables shared between build steps
   # do not include sensitive credentials and tokens here, instead pass them
