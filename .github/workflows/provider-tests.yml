@@ -1,5 +1,5 @@
 name: Provider Test
-on: [push]
+on: workflow_dispatch
 jobs:
   endurance-test:
     name: Provider Test
